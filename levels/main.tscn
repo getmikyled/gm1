@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://demet1vi3ke7d"]
 
-[ext_resource type="Script" uid="uid://cyabxffnuw34e" path="res://scripts/characters/players/PlayerController.cs" id="1_2262g"]
+[ext_resource type="Script" uid="uid://cyabxffnuw34e" path="res://scripts/characters/player/PlayerController.cs" id="1_2262g"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_ri1ix"]
 
